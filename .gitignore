@@ -1,0 +1,17 @@
+# dbt generated files
+target/
+dbt_packages/
+logs/
+
+# credentials / secrets
+profiles.yml
+.env
+*.json
+*service-account*.json
+*key*.json
+credentials*.json
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

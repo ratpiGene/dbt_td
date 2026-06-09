@@ -1,0 +1,31 @@
+version: 2
+
+sources:
+  - name: sales_database
+    database: project-c76e26ba-36a6-4b05-abb
+    schema: public
+    tables:
+      - name: feedback
+      - name: order
+      - name: order_item
+      - name: payment
+      - name: product
+      - name: seller
+      - name: user
+
+  - name: google_sheets
+    database: project-c76e26ba-36a6-4b05-abb
+    schema: airbyte
+    tables:
+      - name: ad_clicks
+      - name: sales_data
+      - name: ad_performance
+
+  - name: google_analytics_4
+    database: project-c76e26ba-36a6-4b05-abb
+    schema: google_analytics_4
+    tables:
+      - name: events_20210131
+      - name: event_flattened
+      - name: event_flattened_clustered
+      - name: session
